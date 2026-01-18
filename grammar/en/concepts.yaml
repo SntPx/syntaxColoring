@@ -1,0 +1,56 @@
+notation: visgram-1.0
+language: en
+
+concepts:
+  NG:
+    type: group
+    description: Groupe Nominal
+
+  VG:
+    type: group
+    description: Groupe Verbal
+
+  Subject:
+    type: function
+    description: Sujet
+
+  DOBJ:
+    type: function
+    description: Complément d'Objet Direct
+
+  IOBJ:
+    type: function
+    description: Complément d'Objet Indirect
+
+  SATT:
+    type: function
+    description: Attribut du sujet # Attribut du sujet
+
+  PHVB:
+    type: nature
+    description: Phrasal Verb  # Phrasal verb
+
+  VRB:
+    type: nature
+    description: Verbe
+
+  ADJ:
+    type: nature
+    description: Adjectif qualificatif
+
+  ADV:
+    type: nature
+    description: Adverbe
+
+  WHWD:
+    type: nature
+    description: Wh- Word # Wh- word
+
+  AUX:
+    type: nature
+    description: Auxiliaire  # auxiliary
+
+  MAUX:
+    type: nature
+    description: Auxiliaire modal # modal auxiliary
+

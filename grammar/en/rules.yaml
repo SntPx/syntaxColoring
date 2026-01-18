@@ -1,0 +1,28 @@
+rules:
+  - identify: NG
+    as: span
+    pattern: [DET] ADJ* NOUN
+
+  - identify: Subject
+    as: span
+    from: NG
+    condition:
+      dep: nsubj
+
+  - identify: VRB
+    as: token
+    condition:
+      pos: VERB
+      morph:
+        VerbForm: Fin
+
+  - identify: VG
+    as: span
+    contains:
+      - VRB
+
+  - identify: DOBJ
+    as: span
+    from: NG
+    condition:
+      dep: dobj

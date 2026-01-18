@@ -1,0 +1,31 @@
+version: 1
+
+profile: "mid-school"
+lang: "en"
+
+palette:
+  red: "#ff000"
+  blue: "#0000ff"
+  black: "#000000"
+  green: "#00ff00"
+  light_green: "#cfcfcf"
+
+
+marks:
+  parens: ["(", ")"]
+  brackets: ["[", "]"]
+  braces: ["{", "}"]
+
+rules:
+  - name: Subject
+    match:
+      dep: nsubj
+    visual:
+      color: blue
+      bold: true
+      label: "Subject"
+
+  - name: PresentVerb3rd
+    match:
+      tag: VBZ
+      visual:
